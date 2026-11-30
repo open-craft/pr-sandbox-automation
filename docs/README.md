@@ -363,6 +363,10 @@ minute or two. If you notice the app is stuck in this status for more than
 10-15 minutes, it means something has gone wrong. You should trigger a new pipeline
 by pushing a commit to your PR.
 ![Checkrun waiting status](/docs/images/check_run_waiting.png)
+4. There is the rare possibility of race condition failures
+if multiple PRs are labelled with `create-sandbox` at the same time.
+Try to leave a few minutes between labelling PRs,
+and if any fail, push an empty commit to re-trigger the deployment.
 
 > [!TIP]
 > If you regularly notice any issue which is not mentioned here, please check

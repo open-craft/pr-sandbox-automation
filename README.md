@@ -85,7 +85,7 @@ Each secret should expose a key with the same name so it becomes a file in
 - `pr-sandbox-argocd-readonly-user-password`
 - `pr-sandbox-extra-configs`
 
-Example creation (one secret per key):
+Example creation (one secret per key) :
 
 ```shell
 kubectl create secret generic pr-sandbox-github-webhook-secret \
